@@ -3,7 +3,7 @@
  "package": "quixstreams",
  "version": "1.0.0",
  "title": "مكتبة quixstreams للغة APL",
- "description": "مكتبة quixstreams للغة APL. كلمات عربية للغة APL تلف حزمة quixstreams.",
+ "description": "معالجة تدفّقات البيانات عبر Kafka بأسماء عربية: التطبيقات والحالة.",
  "entry": "quixstreams_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
